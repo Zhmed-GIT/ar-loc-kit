@@ -1,9 +1,0 @@
-arabic-reshaper>=3.0.0
-python-bidi>=0.6.0
-# Termux ARM64 fallback if python-bidi fails to build Rust extensions:
-# pip install python-bidi-android==0.6.11
-Pillow>=10.0.0
-numpy>=1.26.0
-fonttools>=4.50.0
-# Optional (required for Unity games):
-UnityPy==1.25.4
