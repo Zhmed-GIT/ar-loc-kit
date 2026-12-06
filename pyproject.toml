@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ar-loc-kit"
+version = "2.0.0"
+description = "Cross-platform Arabic game localization toolkit & AI-agent workflow for PC, Console, and Mobile games."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "arabic-reshaper>=3.0.0",
+    "Pillow>=10.0.0",
+    "numpy>=1.26.0",
+    "fonttools>=4.50.0",
+]
+
+[project.optional-dependencies]
+bidi = ["python-bidi>=0.6.0"]
+unity = ["UnityPy==1.25.4"]
+all = ["python-bidi>=0.6.0", "UnityPy==1.25.4"]
+
+[project.scripts]
+arlockit = "arlockit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["arlockit*"]
